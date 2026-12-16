@@ -180,7 +180,7 @@
     return node;
   };
 
-  const waButton = (cfg, label, msg, cls = 'btn btn-primary btn-sm') =>
+  const waButton = (cfg, label, msg, cls = 'btn btn-wa btn-sm') =>
     el('a', { class: cls, href: waLink(cfg, msg), target: '_blank', rel: 'noopener' }, svgIcon(ICON_WA, { fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }), label);
 
   const img = (src, alt) => el('img', { src, alt: alt || '', loading: 'lazy' });
