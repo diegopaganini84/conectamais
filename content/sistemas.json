@@ -1,0 +1,36 @@
+{
+  "itens": [
+    {
+      "titulo": "PDV para choperia",
+      "descricao": "Mesas, comandas, cozinha, caixa e estoque em um só lugar.",
+      "aviso": "Demonstração. Senha do dono: 1234",
+      "imagem": "/images/sistemas/chopp.webp",
+      "link": "pdv/",
+      "botao": "Ver demonstração"
+    },
+    {
+      "titulo": "PDV para loja de roupas",
+      "descricao": "Vendas, crediário, estoque, caixa e relatórios.",
+      "aviso": "Demonstração. Senha do gerente: 1234",
+      "imagem": "/images/sistemas/roupas.webp",
+      "link": "demos/pdv-loja.html",
+      "botao": "Ver demonstração"
+    },
+    {
+      "titulo": "Site para crédito e empréstimos",
+      "descricao": "Simulador de parcelas, linhas de crédito e contato.",
+      "aviso": "Modelo com dados fictícios",
+      "imagem": "/images/sistemas/ticiana.webp",
+      "link": "https://ticianacred.netlify.app/",
+      "botao": "Ver demonstração"
+    },
+    {
+      "titulo": "Loja de tênis com 3D",
+      "descricao": "Tênis que gira, três cores, sacola e pedido pelo WhatsApp.",
+      "aviso": "Loja modelo Passo Certo",
+      "imagem": "/images/sistemas/tenis.webp",
+      "link": "tenis/",
+      "botao": "Ver loja"
+    }
+  ]
+}

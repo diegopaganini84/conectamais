@@ -1,145 +1,191 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Conecta + Marketing Digital | Redes sociais e comunicação visual</title>
-  <meta name="description" content="Marketing digital, gestão de redes sociais, vídeos e comunicação visual para empresas que querem aparecer e vender mais.">
-  <meta name="theme-color" content="#2d0f52">
-  <link rel="icon" href="/images/uploads/fv.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conecta + Marketing Digital | Redes sociais, sites e sistemas</title>
+<meta name="description" content="Marketing digital, redes sociais, vídeos, comunicação visual, logotipos, sites, sistemas PDV e cardápios digitais.">
+<meta name="theme-color" content="#2d0f52">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Figtree:wght@400;500;700&display=swap">
+<style>
+:root{--roxo:#2d0f52;--fundo:#1b0833;--sol:#ffc23d;--lilas:#f4f0f9;--tinta:#1d1228;--suave:#665a73;--out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.6 Figtree,system-ui,sans-serif;color:var(--tinta);background:#fff;overflow-x:hidden}
+h1,h2,h3,.marca{font-family:Sora,system-ui,sans-serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.6vw,4.4rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,3.8vw,2.8rem);letter-spacing:-.02em;margin-bottom:12px}
+h3{font-size:1.25rem}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1140px;margin:0 auto;padding:0 18px}
+section.s{padding:88px 0}.lil{background:var(--lilas)}.esc{background:var(--fundo);color:#fff}
+.lead{font-size:1.15rem;max-width:34em;color:var(--suave);margin-bottom:36px}.esc .lead{color:#d5c8e8}
+.btn{display:inline-block;border:0;border-radius:99px;padding:14px 26px;font:700 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:var(--sol);color:#2a1800;transition:transform .16s var(--out)}
+.btn.roxo{background:var(--roxo);color:#fff}.btn.linha{background:none;color:#fff;border:1px solid #ffffff66}
+.btn:active,button:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:#1b0833f2;color:#fff}
+header .w{display:flex;align-items:center;gap:22px;min-height:70px}
+.logo{margin-right:auto;display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.logo img{height:44px;width:auto}
+nav{display:flex;gap:20px}nav a{text-decoration:none;font-size:.96rem;color:#e3d9f2}
+header .btn{padding:9px 18px}
+#abrir{display:none;background:none;color:#fff;border:1px solid #ffffff55;border-radius:99px;padding:8px 16px;font:inherit}
+.hero{background:radial-gradient(800px 500px at 80% 30%,#5a2394,transparent 70%),var(--fundo);color:#fff;padding:72px 0 96px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.hero .w>*{min-width:0}
+.hero h1 span{color:var(--sol)}
+.hero p{font-size:1.18rem;color:#d5c8e8;margin:22px 0 30px;max-width:31em}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.palco{position:relative;aspect-ratio:8/6;transition:transform .5s var(--out)}
+.palco img{position:absolute;width:86%;border-radius:14px;box-shadow:0 30px 60px #0008;transition:transform .5s var(--out),opacity .3s;cursor:pointer}
+.palco img[data-p="0"]{transform:translate(8%,30%);z-index:3}
+.palco img[data-p="1"]{transform:translate(16%,14%) scale(.94);z-index:2;opacity:.85}
+.palco img[data-p="2"]{transform:translate(0,0) scale(.88);z-index:1;opacity:.6}
+.faixa{background:var(--sol);color:#2a1800;overflow:hidden;white-space:nowrap;font:700 1.05rem Sora,system-ui;padding:14px 0}
+.faixa div{display:inline-block;animation:corre 30s linear infinite}.faixa span{margin:0 26px}
+@keyframes corre{to{transform:translateX(-50%)}}
+.serv{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.serv>*{min-width:0}
+.lista{display:grid;gap:8px}
+.lista button{display:flex;gap:14px;align-items:center;text-align:left;font:700 1.05rem Figtree,system-ui;padding:16px 20px;border:1px solid #e3dbed;border-radius:16px;background:#fff;color:var(--tinta);cursor:pointer;transition:background-color .2s,color .2s,transform .16s var(--out)}
+.lista button[aria-pressed=true]{background:var(--roxo);color:#fff;border-color:var(--roxo)}
+#det{background:var(--lilas);border-radius:26px;padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;transition:opacity .2s,filter .2s,transform .2s var(--out)}
+#det.troca{opacity:0;filter:blur(3px);transform:translateY(8px)}
+#det .ic{font-size:4.5rem;line-height:1}#det h3{font-size:2rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}.tags li{background:#fff;border-radius:99px;padding:6px 14px;font-size:.92rem}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.proj{background:#fff;color:var(--tinta);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.proj .foto{overflow:hidden}.proj img{width:100%;aspect-ratio:8/5;object-fit:cover;transition:transform .5s var(--out)}
+.proj div.c{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1;align-items:flex-start}
+.proj small{color:var(--suave)}.proj .btn,.proj .breve{margin-top:auto}.breve{background:#eee9f3;border-radius:99px;padding:13px 22px;color:var(--suave);font-weight:700}
+.card{display:grid;grid-template-columns:1fr minmax(0,360px);gap:56px;align-items:center}
+.fone{background:#fff;border:10px solid #111;border-radius:42px;overflow:hidden;height:600px;display:flex;flex-direction:column;justify-self:center;width:100%;max-width:340px;box-shadow:0 30px 60px #2d0f5240}
+.fone header{position:static;background:var(--roxo);padding:18px}.fone header b{display:block;font:700 1.15rem Sora,system-ui}
+.cats{display:flex;gap:6px;padding:12px}.cats button{flex:1;border:0;border-radius:99px;padding:8px;font:700 .85rem Figtree,system-ui;background:var(--lilas);cursor:pointer;color:var(--tinta)}
+.cats button[aria-pressed=true]{background:var(--sol)}
+#itens{flex:1;overflow:auto;padding:0 14px}
+.item{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #eee}.item i{font-style:normal;font-size:1.9rem}.item p{flex:1;line-height:1.3;font-size:.92rem}
+.item button{width:36px;height:36px;border-radius:50%;border:0;background:var(--roxo);color:#fff;font-size:1.3rem;cursor:pointer;transition:transform .16s var(--out)}
+.total{margin:12px;border:0;border-radius:14px;background:#1fa855;color:#062b14;padding:14px;font:700 .98rem Figtree,system-ui;display:flex;justify-content:space-between}
+.pontos{list-style:none;display:grid;gap:12px;margin-bottom:30px}.pontos li::before{content:"✓";color:#7b35c9;font-weight:700;margin-right:10px}
+.port{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.port a{background:#fff;border-radius:20px;padding:28px;text-decoration:none;min-height:190px;display:flex;flex-direction:column;transition:transform .25s var(--out),background-color .2s,color .2s}
+.port a i{font-style:normal;font-size:2.4rem;margin-bottom:auto}.port a span{color:var(--suave);font-size:.95rem}
+.prod{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}.prod a{border:1px solid #d9cfe8;border-radius:99px;padding:14px 24px;text-decoration:none;font-weight:700;transition:background-color .2s,color .2s}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;list-style:none}.passos li{border-top:4px solid var(--sol);padding-top:20px}.passos p{color:var(--suave);margin-top:8px}
+.anos{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.num{font:800 clamp(7rem,18vw,13rem)/1 Sora,system-ui;color:var(--sol)}
+.orc{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}.orc>*{min-width:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start;align-items:flex-start}.opcoes button{border:1px solid #ffffff55;background:none;color:#fff;border-radius:99px;padding:12px 20px;font:700 .98rem Figtree,system-ui;cursor:pointer;transition:background-color .2s,color .2s,transform .16s var(--out)}
+.opcoes button[aria-pressed=true]{background:var(--sol);border-color:var(--sol);color:#2a1800}
+.resumo{background:#fff;color:var(--tinta);border-radius:24px;padding:28px;display:grid;gap:16px;align-content:start}
+.resumo input{font:inherit;padding:12px 14px;border:1px solid #d9cfe8;border-radius:12px;width:100%}
+#msg{background:var(--lilas);border-radius:14px;padding:14px;font-size:.95rem}
+footer{background:#12051f;color:#cbbcdf;padding:48px 0 96px}footer .w{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}footer a{display:block;text-decoration:none}
+.zap{position:fixed;right:18px;bottom:18px;z-index:15;background:#1fa855;color:#062b14;border-radius:99px;padding:14px 22px;font-weight:700;text-decoration:none;box-shadow:0 10px 28px #0005}
+.rv{transition:opacity .6s var(--out),transform .6s var(--out)}.rv.fora{opacity:0;transform:translateY(24px)}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px)}.proj:hover img{transform:scale(1.04)}.port a:hover{transform:translateY(-6px);background:var(--roxo);color:#fff}.port a:hover span{color:#d5c8e8}.prod a:hover{background:var(--roxo);color:#fff}}
+@media (max-width:980px){nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--fundo);flex-direction:column;padding:18px}nav.ab{display:flex}#abrir{display:block}header .w>.btn{display:none}
+.hero .w,.serv,.card,.orc,.anos{grid-template-columns:1fr}.port{grid-template-columns:1fr 1fr}.anos{gap:12px}}
+@media (max-width:620px){.grid2,.passos,.port{grid-template-columns:1fr}section.s{padding:64px 0}#det{padding:26px}.port a{min-height:150px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.faixa div{animation:none}.palco,.palco img,.rv,#det,.btn,.port a{transition:none}}
+@media(max-width:700px){.zap b{display:none}.zap{width:52px;height:52px;padding:0!important;display:grid;place-items:center;border-radius:50%;font-size:24px}}
+</style>
 </head>
-<body data-page="index">
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Conecta + Marketing Digital — início"><img data-logo src="/images/uploads/logox.webp" alt="Conecta + MKT" height="48"></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span><span></span></button>
-      <nav class="nav" id="nav" aria-label="Principal">
-        <a href="index.html">Início</a>
-        <a href="index.html#servicos">Serviços</a>
-        <a href="clientes.html">Clientes</a>
-        <a href="videos.html">Vídeos</a>
-        <a href="produtos.html">Produtos</a>
-        <a href="trabalhos.html">Trabalhos</a>
-        <a href="index.html#contato">Contato</a>
-        <a class="btn btn-wa" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5516997277355" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 9c0 3 3 6 6 6l1.2-1.6-2-1-1 .6c-.8-.4-1.6-1.2-2-2l.6-1-1-2z"/></svg>WhatsApp</a>
-      </nav>
-    </div>
-  </header>
+<body>
+<header><div class="w">
+<a class="logo marca" href="#inicio"><img src="/images/uploads/logox.webp" alt="Conecta + Marketing Digital" onerror="this.replaceWith('Conecta + MKT')"></a>
+<nav id="nav"><a href="#servicos">Serviços</a><a href="#sistemas">Sistemas e Sites</a><a href="#cardapio">Cardápio digital</a><a href="#portfolios">Portfólios</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="#contato">Pedir orçamento</a><button id="abrir" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main>
+<div class="hero" id="inicio"><div class="w">
+<div><h1>Conectamos a sua marca aos <span>clientes certos</span></h1>
+<p>Marketing digital, comunicação visual, sites, sistemas PDV e cardápios digitais para empresas que querem aparecer e vender mais.</p>
+<div class="acoes"><a class="btn" href="#contato">Pedir orçamento</a><a class="btn linha" href="#portfolios">Ver portfólios</a></div></div>
+<div class="palco" id="palco"><img data-p="0" alt=""><img data-p="1" alt=""><img data-p="2" alt=""></div>
+</div></div>
+<div class="faixa" aria-hidden="true"><div id="faixa"></div></div>
 
-  <main>
-    <section class="hero" id="inicio">
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <p class="eyebrow">Marketing digital · Comunicação visual</p>
-          <h1 data-bind="hero_titulo">Conectamos a sua marca aos clientes certos</h1>
-          <p class="lead" data-bind="hero_subtitulo">Marketing digital, gestão de redes sociais e comunicação visual para empresas que querem aparecer e vender mais.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5516997277355" target="_blank" rel="noopener">Pedir orçamento</a>
-            <a class="btn btn-ghost" href="#portfolios">Ver portfólios</a>
-          </div>
-        </div>
-        <div class="hero-art">
-          <svg viewBox="0 0 280 300" role="img" aria-label="Rede de pontos conectados, símbolo da marca">
-          <path d="M22 72 L100 24 L192 62 L152 140 L240 200 L130 252 L40 200 Z" fill="none" stroke="#f58a3c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M152 140 L130 252" stroke="#f25c6e" stroke-width="9" stroke-linecap="round"/>
-          <circle cx="100" cy="24" r="22" fill="#ffc61a"/><circle cx="22" cy="72" r="22" fill="#ffc61a"/>
-          <circle cx="192" cy="62" r="16" fill="#f25c6e"/><circle cx="152" cy="140" r="25" fill="#ff6b6b"/>
-          <circle cx="40" cy="200" r="14" fill="#ff8a3c"/><circle cx="240" cy="200" r="22" fill="#a855f0"/>
-          <circle cx="130" cy="252" r="25" fill="#ff6b6b"/>
-        </svg>
-        </div>
-      </div>
-    </section>
+<section class="s" id="servicos"><div class="w"><h2>O que a Conecta + faz pela sua marca</h2><p class="lead">Toque em um serviço para ver os detalhes.</p>
+<div class="serv"><div class="lista" id="lista"></div><div id="det" aria-live="polite"></div></div></div></section>
 
-    <section class="section section-alt" id="servicos">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Serviços</p>
-          <h2>O que a Conecta + faz pela sua marca</h2>
-        </div>
-        <div class="services" id="servicos-grid">
-          <article class="service"><div class="icon" aria-hidden="true">📱</div><h3>Gestão de redes sociais</h3><p>Planejamento, artes e legendas para Instagram e Facebook, com estratégia pensada para o seu público.</p></article>
-          <article class="service"><div class="icon" aria-hidden="true">🎬</div><h3>Vídeos e Reels</h3><p>Vídeos curtos criados com inteligência artificial para chamar atenção e apresentar a sua marca.</p></article>
-          <article class="service"><div class="icon" aria-hidden="true">🖨️</div><h3>Comunicação visual</h3><p>Cartões de visita, adesivos, banners, faixas e outras peças para divulgar o seu negócio.</p></article>
-          <article class="service"><div class="icon" aria-hidden="true">✏️</div><h3>Criação de logotipo</h3><p>Identidade visual com cara de empresa grande, do logotipo às peças do dia a dia.</p></article>
-        </div>
-      </div>
-    </section>
+<section class="s esc" id="sistemas"><div class="w"><h2>Sistemas e Sites</h2><p class="lead">Sistemas PDV para lojas e bares e sites para o seu negócio. Veja alguns exemplos.</p>
+<div class="grid2" id="projetos"></div></div></section>
 
-    <section class="section" id="portfolios">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Portfólios</p>
-          <h2>Cada trabalho no seu lugar</h2>
-          <p>Gestão de redes, vídeos, produtos à venda e trabalhos já entregues, separados para você encontrar rápido o que procura.</p>
-        </div>
-        <div class="pf-cards" id="portfolio-cards">
-          <a class="pf-card" href="clientes.html"><div class="pf-card-body"><h3>Clientes</h3><span class="go">Ver portfólio →</span></div></a>
-          <a class="pf-card" href="videos.html"><div class="pf-card-body"><h3>Vídeos</h3><span class="go">Ver portfólio →</span></div></a>
-          <a class="pf-card" href="produtos.html"><div class="pf-card-body"><h3>Produtos</h3><span class="go">Ver portfólio →</span></div></a>
-          <a class="pf-card" href="trabalhos.html"><div class="pf-card-body"><h3>Trabalhos feitos</h3><span class="go">Ver portfólio →</span></div></a>
-        </div>
-      </div>
-    </section>
+<section class="s lil" id="cardapio"><div class="w card">
+<div><h2>Cardápio digital no celular do seu cliente</h2><p class="lead">Teste no exemplo: escolha uma categoria e adicione itens ao pedido.</p>
+<ul class="pontos"><li>Produtos separados por categoria</li><li>Preço e descrição fáceis de ler</li><li>Visual com as cores da sua marca</li></ul>
+<a class="btn roxo" href="https://wa.me/5516997277355?text=Ol%C3%A1!%20Quero%20um%20card%C3%A1pio%20digital." target="_blank" rel="noopener">Quero um cardápio digital</a></div>
+<div class="fone"><header><b>Lanchonete Exemplo</b><small>Cardápio de demonstração</small></header><div class="cats" id="cats"></div><div id="itens"></div><div class="total" aria-live="polite"><span id="qtd">0 itens</span><span id="soma">R$ 0,00</span></div></div>
+</div></section>
 
-    <section class="section section-lav" id="sobre">
-      <div class="container about">
-        <div class="about-stat">
-          <span class="about-num">20</span>
-          <span class="about-label">anos de estrada no design gráfico</span>
-        </div>
-        <div class="about-text">
-          <p class="eyebrow">Sobre</p>
-          <h2 data-bind="sobre_titulo">Design com estratégia, de ponta a ponta</h2>
-          <p data-bind="sobre_texto">São cerca de 20 anos de estrada no design gráfico, agora unidos ao marketing digital.
-A Conecta + cuida da imagem da sua empresa na internet e no mundo real: do post no Instagram à faixa na fachada.</p>
-        </div>
-      </div>
-    </section>
+<section class="s" id="portfolios"><div class="w"><h2>Cada trabalho no seu lugar</h2><p class="lead">Gestão de redes, vídeos, produtos à venda e trabalhos já entregues.</p>
+<div class="lil" style="border-radius:28px;padding:16px"><div class="port">
+<a href="clientes.html"><i>🤝</i><h3>Clientes</h3><span>Ver portfólio</span></a><a href="videos.html"><i>🎬</i><h3>Vídeos</h3><span>Ver portfólio</span></a><a href="produtos.html"><i>🛍️</i><h3>Produtos</h3><span>Ver portfólio</span></a><a href="trabalhos.html"><i>🎨</i><h3>Trabalhos feitos</h3><span>Ver portfólio</span></a></div></div></div></section>
 
-    <section class="cta-band" id="contato">
-      <div class="container">
-        <h2>Vamos conectar a sua marca?</h2>
-        <p>Conte o que você precisa e receba uma proposta sem compromisso.</p>
-        <div class="cta-actions">
-          <a class="btn btn-wa" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5516997277355" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 9c0 3 3 6 6 6l1.2-1.6-2-1-1 .6c-.8-.4-1.6-1.2-2-2l.6-1-1-2z"/></svg>Chamar no WhatsApp</a>
-          <a class="btn btn-ghost" data-ig href="https://instagram.com/conecta.maismkt" target="_blank" rel="noopener">Instagram @conecta.maismkt</a>
-        </div>
-      </div>
-    </section>
-  </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <img data-logo src="/images/uploads/logox.webp" alt="Conecta + MKT">
-        <p data-bind="rodape">Marketing digital e comunicação visual para a sua marca crescer.</p>
-      </div>
-      <div>
-        <h3>Páginas</h3>
-        <a href="clientes.html">Clientes</a>
-        <a href="videos.html">Vídeos</a>
-        <a href="produtos.html">Produtos</a>
-        <a href="trabalhos.html">Trabalhos feitos</a>
-      </div>
-      <div>
-        <h3>Contato</h3>
-        <a data-wa="" href="https://wa.me/5516997277355" target="_blank" rel="noopener"><span data-wa-display>(16) 99727-7355</span></a>
-        <a data-ig href="https://instagram.com/conecta.maismkt" target="_blank" rel="noopener"><span data-ig-display>@conecta.maismkt</span></a>
-        <a data-email href="#" hidden></a>
-      </div>
-    </div>
-    <div class="container copyright">© <span id="year">2026</span> <span data-bind="nome">Conecta + Marketing Digital</span></div>
-  </footer>
 
-  <a class="wa-float" data-wa="Olá! Vim pelo site e gostaria de um orçamento." href="https://wa.me/5516997277355" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 9c0 3 3 6 6 6l1.2-1.6-2-1-1 .6c-.8-.4-1.6-1.2-2-2l.6-1-1-2z"/></svg>
-  </a>
+<section class="s"><div class="w"><h2>Como começar</h2><p class="lead">Três passos simples.</p><ol class="passos"><li><h3>Chame no WhatsApp</h3><p>Conte o que a sua empresa precisa.</p></li><li><h3>Receba a proposta</h3><p>Sem compromisso.</p></li><li><h3>Coloque sua marca no ar</h3><p>Na internet e no mundo real.</p></li></ol></div></section>
 
-  <script src="js/main.js" defer></script>
-</body>
-</html>
+<section class="s esc" id="sobre"><div class="w anos"><div class="num" id="num">23</div><div><h2>anos de design gráfico e comunicação visual</h2><p class="lead" style="margin:0">Design com estratégia, agora unido ao marketing digital. A Conecta + cuida da imagem da sua empresa, do post no Instagram à faixa na fachada.</p></div></div></section>
+
+<section class="s hero" id="contato"><div class="w" style="display:block"><h2>Vamos conectar a sua marca?</h2><p>Marque o que você precisa e envie o pedido pronto pelo WhatsApp.</p>
+<div class="orc"><div class="opcoes" id="opcoes"></div>
+<div class="resumo"><label for="nome"><b>Seu nome</b></label><input id="nome" autocomplete="name"><div id="msg" aria-live="polite"></div><a class="btn roxo" id="enviar" target="_blank" rel="noopener">Chamar no WhatsApp</a><a href="https://instagram.com/conecta.maismkt" target="_blank" rel="noopener">Instagram @conecta.maismkt</a></div></div></div></section>
+</main>
+<footer><div class="w"><div><b class="marca">Conecta + Marketing Digital</b><p>Marketing digital e comunicação visual para a sua marca crescer.</p><p>© <span id="ano">2026</span> Conecta + Marketing Digital</p></div>
+<div><b>Páginas</b><a href="clientes.html">Clientes</a><a href="videos.html">Vídeos</a><a href="produtos.html">Produtos</a><a href="trabalhos.html">Trabalhos feitos</a></div>
+<div><b>Contato</b><a href="https://wa.me/5516997277355">(16) 99727-7355</a><a href="https://instagram.com/conecta.maismkt">@conecta.maismkt</a></div></div></footer>
+<a class="zap" href="https://wa.me/5516997277355" target="_blank" rel="noopener" aria-label="WhatsApp"><span aria-hidden="true">💬</span><b>WhatsApp</b></a>
+<script>
+const $=id=>document.getElementById(id), calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let serv=[
+['📱','Gestão de redes sociais','Planejamento, artes e legendas para Instagram e Facebook, com estratégia pensada para o seu público.',['Planejamento','Artes','Legendas']],
+['🎬','Vídeos e Reels','Vídeos curtos criados com inteligência artificial para chamar atenção e apresentar a sua marca.',['Reels','Vídeos curtos']],
+['🖨️','Comunicação visual','Cartões de visita, adesivos, banners, faixas e outras peças para divulgar o seu negócio.',['Cartões','Adesivos','Banners','Faixas']],
+['✏️','Criação de logotipo','Identidade visual com cara de empresa grande, do logotipo às peças do dia a dia.',['Logotipo','Identidade visual']],
+['💻','Criação de sites','Sites para apresentar o seu negócio e receber contatos pelo WhatsApp.',['Sites','Lojas modelo']],
+['🧾','Sistemas PDV','Sistemas de venda para lojas e bares, com caixa, estoque e relatórios.',['Lojas','Bares']],
+['🍔','Cardápio digital','Seu cardápio no celular do cliente, organizado e com a cara da sua marca.',['Restaurantes','Lanchonetes','Bares']]];
+(async()=>{
+const ler=p=>fetch(p,{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}));
+const [cfg,sis]=await Promise.all([ler('content/config.json'),ler('content/sistemas.json')]);
+if(cfg.servicos?.length)serv=cfg.servicos.map(x=>[esc(x.icone),esc(x.titulo),esc(x.descricao),(x.tags||[]).map(esc)]);
+const q=s=>document.querySelector(s),txt=(s,v)=>{const n=q(s);if(n&&v)n.textContent=v};
+if(cfg.hero_titulo){const p=cfg.hero_titulo.split(' ');q('.hero h1').innerHTML=esc(p.slice(0,-2).join(' '))+' <span>'+esc(p.slice(-2).join(' '))+'</span>'}
+txt('.hero p',cfg.hero_subtitulo);txt('#sobre h2',cfg.sobre_titulo);txt('#sobre .lead',cfg.sobre_texto);txt('#num',cfg.anos);txt('footer p',cfg.rodape);
+if(cfg.logo)q('.logo img')?.setAttribute('src',cfg.logo);
+if(cfg.favicon)document.head.insertAdjacentHTML('beforeend',`<link rel="icon" href="${esc(cfg.favicon)}">`);
+if(cfg.hero_imagem&&!cfg.hero_imagem.includes('placeholders')){const a=(cfg.hero_escurecer??55)/100;q('#inicio').style.background=`linear-gradient(rgba(27,8,51,${a}),rgba(27,8,51,${a})),url("${encodeURI(cfg.hero_imagem)}") center/cover`}
+const itens=sis.itens||[];
+$('projetos').innerHTML=itens.map(x=>`<article class="proj"><div class="foto">${x.imagem?`<img src="${esc(x.imagem)}" alt="${esc(x.titulo)}">`:''}</div><div class="c"><h3>${esc(x.titulo)}</h3><p>${esc(x.descricao)}</p><small>${esc(x.aviso)}</small>${x.link&&!/^\s*javascript:/i.test(x.link)?`<a class="btn roxo" href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.botao||'Abrir')}</a>`:'<span class="breve">Demonstração em breve</span>'}</div></article>`).join('');
+document.querySelectorAll('#palco img').forEach((im,i)=>{const x=itens[i];if(x?.imagem){im.src=x.imagem;im.alt=x.titulo}else im.style.display='none'});
+const det=$('det');
+function mostra(i){const [e,t,d,g]=serv[i];det.innerHTML=`<div class="ic">${e}</div><h3>${t}</h3><p>${d}</p><ul class="tags">${g.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn roxo" target="_blank" rel="noopener" href="https://wa.me/5516997277355?text=${encodeURIComponent('Olá! Quero saber sobre '+t+'.')}">Quero este serviço</a>`;[...$('lista').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+let espera;serv.forEach(([e,t],i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=`<span>${e}</span>${t}`;b.onclick=ev=>{clearTimeout(espera);if(calmo||!ev.detail){det.classList.remove('troca');return mostra(i)}det.classList.add('troca');espera=setTimeout(()=>{mostra(i);det.classList.remove('troca')},160)};$('lista').append(b)});mostra(0);
+$('faixa').innerHTML=serv.map(s=>`<span>${s[1]}</span>`).join('').repeat(4);
+const palco=$('palco'),fotos=[...palco.children];
+const gira=()=>fotos.forEach(f=>f.dataset.p=(+f.dataset.p+2)%3);
+let para=false;fotos.forEach(f=>f.onclick=()=>{para=true;gira()});
+if(!calmo){setInterval(()=>{if(!para&&!document.hidden&&!palco.matches(':hover'))gira()},3800);
+if(matchMedia('(pointer:fine)').matches){const h=$('inicio');h.onpointermove=e=>palco.style.transform=`perspective(900px) rotateY(${(e.clientX/innerWidth-.5)*7}deg) rotateX(${(.5-e.clientY/innerHeight)*5}deg)`;h.onpointerleave=()=>palco.style.transform=''}}
+const menu={Lanches:[['🍔','X-Salada',18,'Hambúrguer, queijo, alface e tomate'],['🌭','Cachorro-quente',12,'Salsicha, molho e batata palha'],['🥪','Misto quente',10,'Presunto e queijo na chapa']],Porções:[['🍟','Batata frita',22,'Porção crocante para dividir'],['🍗','Frango a passarinho',34,'Com alho e limão'],['🧀','Queijo coalho',26,'Dourado na chapa']],Bebidas:[['🥤','Refrigerante lata',6,'350 ml, bem gelado'],['🧃','Suco natural',9,'Gelada e refrescante'],['💧','Água mineral',4,'Com ou sem gás']]};
+let qtd=0,soma=0;const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function cat(n){$('itens').innerHTML=menu[n].map(([e,t,v,o])=>`<div class="item"><i>${e}</i><p><b>${t}</b><br><small>${o}</small><br>${brl(v)}</p><button data-v="${v}" aria-label="Adicionar ${t}">+</button></div>`).join('');[...$('cats').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===n))}
+Object.keys(menu).forEach(n=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>cat(n);$('cats').append(b)});cat('Lanches');
+$('itens').onclick=e=>{const v=+e.target.dataset.v;if(!v)return;qtd++;soma+=v;$('qtd').textContent=qtd+(qtd>1?' itens':' item');$('soma').textContent=brl(soma)};
+const sel=new Set();
+function pedido(){const n=$('nome').value.trim(),m=`Olá!${n?' Sou '+n+'.':''} ${sel.size?'Quero um orçamento de: '+[...sel].join(', ')+'.':'Quero um orçamento.'}`;$('msg').textContent=m;$('enviar').href='https://wa.me/5516997277355?text='+encodeURIComponent(m)}
+serv.forEach(([,t])=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',false);b.onclick=()=>{sel.has(t)?sel.delete(t):sel.add(t);b.setAttribute('aria-pressed',sel.has(t));pedido()};$('opcoes').append(b)});
+$('ano').textContent=new Date().getFullYear();
+$('nome').oninput=pedido;pedido();
+$('abrir').onclick=()=>$('abrir').setAttribute('aria-expanded',$('nav').classList.toggle('ab'));
+$('nav').onclick=()=>{$('nav').classList.remove('ab');$('abrir').setAttribute('aria-expanded',false)};
+if(!calmo&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.remove('fora');io.unobserve(e.target);
+if(e.target.querySelector('#num')){const t0=performance.now();(function f(t){const k=Math.min(Math.max((t-t0)/900,0),1);$('num').textContent=Math.round((cfg.anos||23)*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}}),{threshold:.12});
+document.querySelectorAll('section.s>.w').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('rv','fora');io.observe(el)}})}
+const wa=String(cfg.whatsapp||'').replace(/\D/g,''),ig=String(cfg.instagram||'').replace('@','');
+const fix=()=>document.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');let n=h;if(wa)n=n.replace(/wa\.me\/\d+/,'wa.me/'+wa);if(ig)n=n.replace(/instagram\.com\/conecta\.maismkt/,'instagram.com/'+ig);if(n!==h)a.setAttribute('href',n)});
+fix();document.addEventListener('click',fix,true);
+})();
+</script>
+</body></html>

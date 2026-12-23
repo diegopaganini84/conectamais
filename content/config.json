@@ -7,31 +7,69 @@
     {
       "icone": "📱",
       "titulo": "Gestão de redes sociais",
-      "descricao": "Planejamento, artes e legendas para Instagram e Facebook, com estratégia pensada para o seu público."
+      "descricao": "Planejamento, artes e legendas para Instagram e Facebook, com estratégia pensada para o seu público.",
+      "tags": [
+        "Planejamento",
+        "Artes",
+        "Legendas"
+      ]
     },
     {
       "icone": "🎬",
       "titulo": "Vídeos e Reels",
-      "descricao": "Vídeos curtos criados com inteligência artificial para chamar atenção e apresentar a sua marca."
+      "descricao": "Vídeos curtos criados com inteligência artificial para chamar atenção e apresentar a sua marca.",
+      "tags": [
+        "Reels",
+        "Vídeos curtos"
+      ]
     },
     {
       "icone": "🖨️",
       "titulo": "Comunicação visual",
-      "descricao": "Cartões de visita, adesivos, banners, faixas e outras peças para divulgar o seu negócio."
+      "descricao": "Cartões de visita, adesivos, banners, faixas e outras peças para divulgar o seu negócio.",
+      "tags": [
+        "Cartões",
+        "Adesivos",
+        "Banners",
+        "Faixas"
+      ]
     },
     {
       "icone": "✏️",
       "titulo": "Criação de logotipo",
-      "descricao": "Identidade visual com cara de empresa grande, do logotipo às peças do dia a dia."
+      "descricao": "Identidade visual com cara de empresa grande, do logotipo às peças do dia a dia.",
+      "tags": [
+        "Logotipo",
+        "Identidade visual"
+      ]
+    },
+    {
+      "icone": "💻",
+      "titulo": "Criação de sites",
+      "descricao": "Sites para apresentar o seu negócio e receber contatos pelo WhatsApp.",
+      "tags": []
+    },
+    {
+      "icone": "🧾",
+      "titulo": "Sistemas PDV",
+      "descricao": "Sistemas de venda para lojas e bares, com caixa, estoque e relatórios.",
+      "tags": []
+    },
+    {
+      "icone": "🍔",
+      "titulo": "Cardápio digital",
+      "descricao": "Seu cardápio no celular do cliente, organizado e com a cara da sua marca.",
+      "tags": []
     }
   ],
   "favicon": "/images/uploads/fv.png",
-  "hero_subtitulo": "Marketing digital, gestão de redes sociais e comunicação visual para empresas que querem aparecer e vender mais.",
+  "hero_subtitulo": "Marketing digital, comunicação visual, sites, sistemas PDV e cardápios digitais para empresas que querem aparecer e vender mais.",
   "hero_imagem": "/images/placeholders/hero.svg",
   "hero_escurecer": 55,
   "nome": "Conecta + Marketing Digital",
-  "sobre_texto": "São cerca de 20 anos de estrada no design gráfico, agora unidos ao marketing digital.\nA Conecta + cuida da imagem da sua empresa na internet e no mundo real: do post no Instagram à faixa na fachada.",
+  "sobre_texto": "Design com estratégia, agora unido ao marketing digital. A Conecta + cuida da imagem da sua empresa, do post no Instagram à faixa na fachada.",
   "email": "",
   "hero_titulo": "Conectamos a sua marca aos clientes certos",
-  "sobre_titulo": "Design com estratégia, de ponta a ponta"
+  "sobre_titulo": "anos de design gráfico e comunicação visual",
+  "anos": 23
 }

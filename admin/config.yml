@@ -40,9 +40,31 @@ collections:
               - { label: "Ícone (emoji)", name: icone, widget: string, required: false }
               - { label: "Título", name: titulo, widget: string }
               - { label: "Descrição", name: descricao, widget: text, required: false }
+              - { label: "Palavras-chave", name: tags, widget: list, required: false }
+          - { label: "Anos de experiência", name: anos, widget: number, value_type: int }
           - { label: "Título da seção Sobre", name: sobre_titulo, widget: string }
           - { label: "Texto da seção Sobre", name: sobre_texto, widget: text }
           - { label: "Frase do rodapé", name: rodape, widget: string }
+
+  - name: sistemas_sites
+    label: "💻 Sistemas e Sites"
+    files:
+      - name: sistemas
+        label: "Sistemas e Sites"
+        file: content/sistemas.json
+        fields:
+          - label: "Itens"
+            name: itens
+            widget: list
+            label_singular: "item"
+            summary: "{{fields.titulo}}"
+            fields:
+              - { label: "Título", name: titulo, widget: string, required: true }
+              - { label: "Descrição", name: descricao, widget: text, required: false }
+              - { label: "Aviso (ex: senha da demonstração)", name: aviso, widget: string, required: false }
+              - { label: "Imagem", name: imagem, widget: image, required: true }
+              - { label: "Link (vazio = em breve)", name: link, widget: string, required: false }
+              - { label: "Texto do botão", name: botao, widget: string, required: false }
 
   # ------------------------------------------------------------------
   - name: portfolios
