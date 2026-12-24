@@ -1,8 +1,14 @@
 {
+  "nome": "Conecta + Marketing Digital",
   "logo": "/images/uploads/logox.webp",
-  "rodape": "Marketing digital e comunicação visual para a sua marca crescer.",
+  "favicon": "/images/uploads/fv.png",
+  "hero_imagem": "/images/placeholders/hero.svg",
+  "hero_escurecer": 55,
+  "hero_titulo": "Conectamos a sua marca aos clientes certos",
+  "hero_subtitulo": "Marketing digital, comunicação visual, sites, sistemas PDV e cardápios digitais para empresas que querem aparecer e vender mais.",
   "whatsapp": "5516997277355",
   "instagram": "conecta.maismkt",
+  "email": "",
   "servicos": [
     {
       "icone": "📱",
@@ -62,14 +68,8 @@
       "tags": []
     }
   ],
-  "favicon": "/images/uploads/fv.png",
-  "hero_subtitulo": "Marketing digital, comunicação visual, sites, sistemas PDV e cardápios digitais para empresas que querem aparecer e vender mais.",
-  "hero_imagem": "/images/placeholders/hero.svg",
-  "hero_escurecer": 55,
-  "nome": "Conecta + Marketing Digital",
-  "sobre_texto": "Design com estratégia, agora unido ao marketing digital. A Conecta + cuida da imagem da sua empresa, do post no Instagram à faixa na fachada.",
-  "email": "",
-  "hero_titulo": "Conectamos a sua marca aos clientes certos",
+  "anos": 23,
   "sobre_titulo": "anos de design gráfico e comunicação visual",
-  "anos": 23
+  "sobre_texto": "Design com estratégia, agora unido ao marketing digital. A Conecta + cuida da imagem da sua empresa, do post nas redes sociais, ate a fachada da sua empresa.",
+  "rodape": "Marketing digital e comunicação visual para a sua marca crescer."
 }
