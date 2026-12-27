@@ -22,7 +22,8 @@
       "titulo": "Site para crédito e empréstimos",
       "descricao": "Simulador de parcelas, linhas de crédito e contato.",
       "aviso": "Modelo com dados fictícios",
-      "imagem": "/images/sistemas/ticiana.webp",
+      "imagem": "/images/sistemas/ticiana-celular.webp",
+      "capa": "/images/sistemas/ticiana.webp",
       "link": "https://ticianacred.netlify.app/",
       "botao": "Ver demonstração"
     },
@@ -34,6 +35,14 @@
       "link": "tenis/",
       "botao": "Ver loja",
       "capa": "/images/sistemas/tenis.webp"
+    },
+    {
+      "titulo": "Cardápio digital",
+      "descricao": "Seu cardápio no celular do cliente, separado por categorias.",
+      "aviso": "Demonstração com itens fictícios",
+      "imagem": "/images/sistemas/cardapio-celular.webp",
+      "link": "demos/cardapio.html",
+      "botao": "Ver demonstração"
     }
   ]
 }

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardápio digital | Demonstração Conecta +</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700&family=Figtree:wght@400;700&display=swap">
+<style>
+:root{--roxo:#2d0f52;--fundo:#1b0833;--sol:#ffc23d;--lilas:#f4f0f9;--tinta:#1d1228;--suave:#665a73;--out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:400 17px/1.6 Figtree,system-ui,sans-serif;color:var(--tinta);background:#fff;overflow-x:hidden}
+h1,h2,h3,.marca{font-family:Sora,system-ui,sans-serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.6vw,4.4rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.8rem,3.8vw,2.8rem);letter-spacing:-.02em;margin-bottom:12px}
+h3{font-size:1.25rem}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1140px;margin:0 auto;padding:0 18px}
+section.s{padding:88px 0}.lil{background:var(--lilas)}.esc{background:var(--fundo);color:#fff}
+.lead{font-size:1.15rem;max-width:34em;color:var(--suave);margin-bottom:36px}.esc .lead{color:#d5c8e8}
+.btn{display:inline-block;border:0;border-radius:99px;padding:14px 26px;font:700 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:var(--sol);color:#2a1800;transition:transform .16s var(--out)}
+.btn.roxo{background:var(--roxo);color:#fff}.btn.linha{background:none;color:#fff;border:1px solid #ffffff66}
+.btn:active,button:active{transform:scale(.97)}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:#1b0833f2;color:#fff}
+header .w{display:flex;align-items:center;gap:22px;min-height:70px}
+.logo{margin-right:auto;display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.logo img{height:44px;width:auto}
+nav{display:flex;gap:20px}nav a{text-decoration:none;font-size:.96rem;color:#e3d9f2}
+header .btn{padding:9px 18px}
+#abrir{display:none;background:none;color:#fff;border:1px solid #ffffff55;border-radius:99px;padding:8px 16px;font:inherit}
+.hero{background:radial-gradient(800px 500px at 80% 30%,#5a2394,transparent 70%),var(--fundo);color:#fff;padding:72px 0 96px}
+.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.hero .w>*{min-width:0}
+.hero h1 span{color:var(--sol)}
+.hero p{font-size:1.18rem;color:#d5c8e8;margin:22px 0 30px;max-width:31em}
+.acoes{display:flex;gap:12px;flex-wrap:wrap}
+.palco{position:relative;aspect-ratio:8/6;transition:transform .5s var(--out)}
+.palco img{position:absolute;width:86%;border-radius:14px;box-shadow:0 30px 60px #0008;transition:transform .5s var(--out),opacity .3s;cursor:pointer}
+.palco img[data-p="0"]{transform:translate(8%,30%);z-index:3}
+.palco img[data-p="1"]{transform:translate(16%,14%) scale(.94);z-index:2;opacity:.85}
+.palco img[data-p="2"]{transform:translate(0,0) scale(.88);z-index:1;opacity:.6}
+.faixa{background:var(--sol);color:#2a1800;overflow:hidden;white-space:nowrap;font:700 1.05rem Sora,system-ui;padding:14px 0}
+.faixa div{display:inline-block;animation:corre 30s linear infinite}.faixa span{margin:0 26px}
+@keyframes corre{to{transform:translateX(-50%)}}
+.serv{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.serv>*{min-width:0}
+.lista{display:grid;gap:8px}
+.lista button{display:flex;gap:14px;align-items:center;text-align:left;font:700 1.05rem Figtree,system-ui;padding:16px 20px;border:1px solid #e3dbed;border-radius:16px;background:#fff;color:var(--tinta);cursor:pointer;transition:background-color .2s,color .2s,transform .16s var(--out)}
+.lista button[aria-pressed=true]{background:var(--roxo);color:#fff;border-color:var(--roxo)}
+#det{background:var(--lilas);border-radius:26px;padding:40px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;transition:opacity .2s,filter .2s,transform .2s var(--out)}
+#det.troca{opacity:0;filter:blur(3px);transform:translateY(8px)}
+#det .ic{font-size:4.5rem;line-height:1}#det h3{font-size:2rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}.tags li{background:#fff;border-radius:99px;padding:6px 14px;font-size:.92rem}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.proj{background:#fff;color:var(--tinta);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.proj .foto{overflow:hidden}.proj img{width:100%;aspect-ratio:8/5;object-fit:cover;transition:transform .5s var(--out)}
+.proj div.c{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1;align-items:flex-start}
+.proj small{color:var(--suave)}.proj .btn,.proj .breve{margin-top:auto}.breve{background:#eee9f3;border-radius:99px;padding:13px 22px;color:var(--suave);font-weight:700}
+.card{display:grid;grid-template-columns:1fr minmax(0,360px);gap:56px;align-items:center}
+.fone{background:#fff;border:10px solid #111;border-radius:42px;overflow:hidden;height:600px;display:flex;flex-direction:column;justify-self:center;width:100%;max-width:340px;box-shadow:0 30px 60px #2d0f5240}
+.fone header{position:static;background:var(--roxo);padding:18px}.fone header b{display:block;font:700 1.15rem Sora,system-ui}
+.cats{display:flex;gap:6px;padding:12px}.cats button{flex:1;border:0;border-radius:99px;padding:8px;font:700 .85rem Figtree,system-ui;background:var(--lilas);cursor:pointer;color:var(--tinta)}
+.cats button[aria-pressed=true]{background:var(--sol)}
+#itens{flex:1;overflow:auto;padding:0 14px}
+.item{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #eee}.item i{font-style:normal;font-size:1.9rem}.item p{flex:1;line-height:1.3;font-size:.92rem}
+.item button{width:36px;height:36px;border-radius:50%;border:0;background:var(--roxo);color:#fff;font-size:1.3rem;cursor:pointer;transition:transform .16s var(--out)}
+.total{margin:12px;border:0;border-radius:14px;background:#1fa855;color:#062b14;padding:14px;font:700 .98rem Figtree,system-ui;display:flex;justify-content:space-between}
+.pontos{list-style:none;display:grid;gap:12px;margin-bottom:30px}.pontos li::before{content:"✓";color:#7b35c9;font-weight:700;margin-right:10px}
+.port{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.port a{background:#fff;border-radius:20px;padding:28px;text-decoration:none;min-height:190px;display:flex;flex-direction:column;transition:transform .25s var(--out),background-color .2s,color .2s}
+.port a i{font-style:normal;font-size:2.4rem;margin-bottom:auto}.port a span{color:var(--suave);font-size:.95rem}
+.prod{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}.prod a{border:1px solid #d9cfe8;border-radius:99px;padding:14px 24px;text-decoration:none;font-weight:700;transition:background-color .2s,color .2s}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;list-style:none}.passos li{border-top:4px solid var(--sol);padding-top:20px}.passos p{color:var(--suave);margin-top:8px}
+.anos{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:center}
+.num{font:800 clamp(7rem,18vw,13rem)/1 Sora,system-ui;color:var(--sol)}
+.orc{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}.orc>*{min-width:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start;align-items:flex-start}.opcoes button{border:1px solid #ffffff55;background:none;color:#fff;border-radius:99px;padding:12px 20px;font:700 .98rem Figtree,system-ui;cursor:pointer;transition:background-color .2s,color .2s,transform .16s var(--out)}
+.opcoes button[aria-pressed=true]{background:var(--sol);border-color:var(--sol);color:#2a1800}
+.resumo{background:#fff;color:var(--tinta);border-radius:24px;padding:28px;display:grid;gap:16px;align-content:start}
+.resumo input{font:inherit;padding:12px 14px;border:1px solid #d9cfe8;border-radius:12px;width:100%}
+#msg{background:var(--lilas);border-radius:14px;padding:14px;font-size:.95rem}
+footer{background:#12051f;color:#cbbcdf;padding:48px 0 96px}footer .w{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}footer a{display:block;text-decoration:none}
+.zap{position:fixed;right:18px;bottom:18px;z-index:15;background:#1fa855;color:#062b14;border-radius:99px;padding:14px 22px;font-weight:700;text-decoration:none;box-shadow:0 10px 28px #0005}
+.rv{transition:opacity .6s var(--out),transform .6s var(--out)}.rv.fora{opacity:0;transform:translateY(24px)}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px)}.proj:hover img{transform:scale(1.04)}.port a:hover{transform:translateY(-6px);background:var(--roxo);color:#fff}.port a:hover span{color:#d5c8e8}.prod a:hover{background:var(--roxo);color:#fff}}
+@media (max-width:980px){nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--fundo);flex-direction:column;padding:18px}nav.ab{display:flex}#abrir{display:block}header .w>.btn{display:none}
+.hero .w,.serv,.card,.orc,.anos{grid-template-columns:1fr}.port{grid-template-columns:1fr 1fr}.anos{gap:12px}}
+@media (max-width:620px){.grid2,.passos,.port{grid-template-columns:1fr}section.s{padding:64px 0}#det{padding:26px}.port a{min-height:150px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.faixa div{animation:none}.palco,.palco img,.rv,#det,.btn,.port a{transition:none}}
+@media(max-width:700px){.zap b{display:none}.zap{width:52px;height:52px;padding:0!important;display:grid;place-items:center;border-radius:50%;font-size:24px}}
+
+body{background:var(--fundo);min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px}
+.fone{height:min(680px,calc(100dvh - 100px));min-height:440px}
+.volta{color:#d5c8e8;font-size:.95rem}</style></head>
+<body>
+<div class="fone"><header><b>Lanchonete Exemplo</b><small>Cardápio de demonstração</small></header><div class="cats" id="cats"></div><div id="itens"></div><div class="total" aria-live="polite"><span id="qtd">0 itens</span><span id="soma">R$ 0,00</span></div></div>
+<a class="volta" href="../index.html#sistemas">Voltar para a Conecta +</a>
+<script>const $=id=>document.getElementById(id);
+const menu={Lanches:[['🍔','X-Salada',18,'Hambúrguer, queijo, alface e tomate'],['🌭','Cachorro-quente',12,'Salsicha, molho e batata palha'],['🥪','Misto quente',10,'Presunto e queijo na chapa']],Porções:[['🍟','Batata frita',22,'Porção crocante para dividir'],['🍗','Frango a passarinho',34,'Com alho e limão'],['🧀','Queijo coalho',26,'Dourado na chapa']],Bebidas:[['🥤','Refrigerante lata',6,'350 ml, bem gelado'],['🧃','Suco natural',9,'Gelada e refrescante'],['💧','Água mineral',4,'Com ou sem gás']]};
+let qtd=0,soma=0;const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function cat(n){$('itens').innerHTML=menu[n].map(([e,t,v,o])=>`<div class="item"><i>${e}</i><p><b>${t}</b><br><small>${o}</small><br>${brl(v)}</p><button data-v="${v}" aria-label="Adicionar ${t}">+</button></div>`).join('');[...$('cats').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===n))}
+Object.keys(menu).forEach(n=>{const b=document.createElement('button');b.type='button';b.textContent=n;b.onclick=()=>cat(n);$('cats').append(b)});cat('Lanches');
+$('itens').onclick=e=>{const v=+e.target.dataset.v;if(!v)return;qtd++;soma+=v;$('qtd').textContent=qtd+(qtd>1?' itens':' item');$('soma').textContent=brl(soma)};
+</script>
+</body></html>

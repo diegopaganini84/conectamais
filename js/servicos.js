@@ -30,7 +30,7 @@ function demoServico(titulo){
   }else if(t.includes('pdv')){
     box.innerHTML=`<div class="telas">${mini('chopp','Choperia','pdv/')}${mini('roupas','Loja de roupas','demos/pdv-loja.html')}</div>${nota('Toque para abrir a demonstração.')}`;
   }else if(t.includes('card')){
-    box.innerHTML=`<div class="telas">${mini('pizzaria','Modelo pizzaria','#cardapio')}</div>${nota('Modelo próprio de cardápio para pizzaria.')}`;
+    box.innerHTML=`<div class="telas">${mini('pizzaria','Modelo pizzaria','demos/cardapio.html')}</div>${nota('Modelo próprio de cardápio para pizzaria.')}`;
   }else return null;
   return box;
 }
