@@ -88,6 +88,7 @@ footer{background:#12051f;color:#cbbcdf;padding:48px 0 96px}footer .w{display:fl
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.faixa div{animation:none}.palco,.palco img,.rv,#det,.btn,.port a{transition:none}}
 @media(max-width:700px){.zap b{display:none}.zap{width:52px;height:52px;padding:0!important;display:grid;place-items:center;border-radius:50%;font-size:24px}}
 </style>
+<link rel="stylesheet" href="css/servicos.css">
 </head>
 <body>
 <header><div class="w">
@@ -135,6 +136,7 @@ footer{background:#12051f;color:#cbbcdf;padding:48px 0 96px}footer .w{display:fl
 <div><b>Páginas</b><a href="clientes.html">Clientes</a><a href="videos.html">Vídeos</a><a href="produtos.html">Produtos</a><a href="trabalhos.html">Trabalhos feitos</a></div>
 <div><b>Contato</b><a href="https://wa.me/5516997277355">(16) 99727-7355</a><a href="https://instagram.com/conecta.maismkt">@conecta.maismkt</a></div></div></footer>
 <a class="zap" href="https://wa.me/5516997277355" target="_blank" rel="noopener" aria-label="WhatsApp"><span aria-hidden="true">💬</span><b>WhatsApp</b></a>
+<script src="js/servicos.js"></script>
 <script>
 const $=id=>document.getElementById(id), calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -158,9 +160,9 @@ if(cfg.favicon)document.head.insertAdjacentHTML('beforeend',`<link rel="icon" hr
 if(cfg.hero_imagem&&!cfg.hero_imagem.includes('placeholders')){const a=(cfg.hero_escurecer??55)/100;q('#inicio').style.background=`linear-gradient(rgba(27,8,51,${a}),rgba(27,8,51,${a})),url("${encodeURI(cfg.hero_imagem)}") center/cover`}
 const itens=sis.itens||[];
 $('projetos').innerHTML=itens.map(x=>`<article class="proj"><div class="foto">${x.imagem?`<img src="${esc(x.imagem)}" alt="${esc(x.titulo)}">`:''}</div><div class="c"><h3>${esc(x.titulo)}</h3><p>${esc(x.descricao)}</p><small>${esc(x.aviso)}</small>${x.link&&!/^\s*javascript:/i.test(x.link)?`<a class="btn roxo" href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.botao||'Abrir')}</a>`:'<span class="breve">Demonstração em breve</span>'}</div></article>`).join('');
-document.querySelectorAll('#palco img').forEach((im,i)=>{const x=itens[i];if(x?.imagem){im.src=x.imagem;im.alt=x.titulo}else im.style.display='none'});
+document.querySelectorAll('#palco img').forEach((im,i)=>{const x=itens[i];if(x?.imagem){im.src=x.capa||x.imagem;im.alt=x.titulo}else im.style.display='none'});
 const det=$('det');
-function mostra(i){const [e,t,d,g]=serv[i];det.innerHTML=`<div class="ic">${e}</div><h3>${t}</h3><p>${d}</p><ul class="tags">${g.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn roxo" target="_blank" rel="noopener" href="https://wa.me/5516997277355?text=${encodeURIComponent('Olá! Quero saber sobre '+t+'.')}">Quero este serviço</a>`;[...$('lista').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i))}
+function mostra(i){const [e,t,d,g]=serv[i];det.innerHTML=`<div class="ic">${e}</div><h3>${t}</h3><p>${d}</p><ul class="tags">${g.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn roxo" target="_blank" rel="noopener" href="https://wa.me/5516997277355?text=${encodeURIComponent('Olá! Quero saber sobre '+t+'.')}">Quero este serviço</a>`;[...$('lista').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const dm=demoServico(serv[i][1]);if(dm)det.querySelector('.btn').before(dm)}
 let espera;serv.forEach(([e,t],i)=>{const b=document.createElement('button');b.type='button';b.innerHTML=`<span>${e}</span>${t}`;b.onclick=ev=>{clearTimeout(espera);if(calmo||!ev.detail){det.classList.remove('troca');return mostra(i)}det.classList.add('troca');espera=setTimeout(()=>{mostra(i);det.classList.remove('troca')},160)};$('lista').append(b)});mostra(0);
 $('faixa').innerHTML=serv.map(s=>`<span>${s[1]}</span>`).join('').repeat(4);
 const palco=$('palco'),fotos=[...palco.children];

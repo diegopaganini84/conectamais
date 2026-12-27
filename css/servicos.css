@@ -1,0 +1,29 @@
+#projetos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,230px));gap:18px;justify-content:center}
+#projetos .proj img{aspect-ratio:9/16;object-fit:cover;object-position:top;background:#111}
+#projetos .proj img[src*="ticiana"]{object-fit:contain}
+#projetos .proj div.c{padding:14px;font-size:.9rem}#projetos .proj h3{font-size:1rem}#projetos .btn{padding:10px 16px}
+@media(max-width:620px){#projetos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#projetos .proj div.c{padding:10px;font-size:.8rem}#projetos .btn{padding:8px 10px;font-size:.82rem}}
+#det{min-width:0}#det:has(.demo) .ic{display:none}
+.demo{width:100%;display:grid;gap:10px;justify-items:center}.demo .nota{color:var(--suave);text-align:center}
+.demo .abas{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.demo button{border:1px solid #d9cfe8;background:#fff;color:var(--tinta);border-radius:99px;padding:6px 14px;font:700 .85rem Figtree,sans-serif;cursor:pointer}
+.demo .abas button[aria-pressed=true]{background:var(--roxo);color:#fff}
+.rede{width:100%;max-width:280px;background:#fff;border:6px solid #111;border-radius:30px;overflow:hidden}
+.rede .topo{padding:10px;text-align:center;font-weight:800;color:#c13584}.rede.fb .topo{background:#1877f2;color:#fff}
+.rolo{height:330px;overflow:hidden}.rolo>div{animation:sobe 18s linear infinite}.rolo:hover>div,.rolo:active>div,.rolo:focus-within>div{animation-play-state:paused}
+@keyframes sobe{to{transform:translateY(-50%)}}
+.post{padding:8px 10px;font-size:.85rem}.quem{display:flex;gap:8px;align-items:center;font-weight:700;margin-bottom:6px}.quem i{width:24px;height:24px;border-radius:50%;background:var(--sol)}
+.arte{height:150px;display:grid;place-items:center;font-size:4rem;border-radius:8px;margin-bottom:8px}.post .curtir[aria-pressed=true]{color:#d6204f}
+.reel{width:100%;max-width:240px;aspect-ratio:9/16;background:#111;border-radius:26px;overflow:hidden}.reel video{width:100%;height:100%;object-fit:cover;cursor:pointer}
+.pecas{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:100%;text-align:center;font-weight:700}.pecas .larga{grid-column:1/-1}.pecas svg{width:100%;max-width:340px}
+.cartao{position:relative;width:140px;height:84px;margin:8px auto;transform-style:preserve-3d;animation:vira 5s ease-in-out infinite}
+.cartao div{position:absolute;inset:0;display:grid;place-content:center;background:var(--roxo);color:#fff;border-radius:8px;backface-visibility:hidden}.cartao .verso{background:var(--sol);color:var(--roxo);font-size:3rem;transform:rotateY(180deg)}.cartao small{font-weight:400;font-size:.65rem}
+@keyframes vira{0%,35%{transform:rotateY(0)}50%,85%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+.adesivo{width:92px;height:92px;margin:4px auto;border-radius:50%;display:grid;place-content:center;background:var(--sol);border:6px solid #fff;box-shadow:0 8px 18px #0003;line-height:1.1;animation:cola 3s ease-in-out infinite}
+@keyframes cola{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg) scale(1.08)}}
+.envelope{animation:passa 6s ease-in-out infinite}@keyframes passa{0%{clip-path:inset(0 100% 0 0)}50%,90%{clip-path:inset(0)}100%{clip-path:inset(0 0 0 100%)}}
+.demo label{display:grid;gap:8px;width:100%;max-width:360px}.demo input{font:inherit;padding:11px 14px;border:1px solid #d9cfe8;border-radius:12px;width:100%}
+.janela{width:100%;max-width:360px;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 14px 30px #0002}.janela .barra{background:#e9e4f0;padding:8px 12px;font-size:.85rem;overflow-wrap:anywhere}
+.pagina{padding:22px;display:grid;gap:10px;justify-items:center;background:var(--fundo);color:#fff}.pagina i{width:80%;height:9px;border-radius:9px;background:#ffffff44}.pagina em{font-style:normal;background:#1fa855;border-radius:99px;padding:7px 16px;font-size:.85rem}
+.telas{display:flex;gap:14px;justify-content:center;width:100%}.tela{flex:1;max-width:170px;text-align:center;text-decoration:none;font-size:.9rem}.tela img{width:100%;aspect-ratio:1/2;object-fit:cover;object-position:top;border:5px solid #111;border-radius:22px}
+@media(prefers-reduced-motion:reduce){.rolo>div,.cartao,.adesivo,.envelope{animation:none}.rolo{overflow:auto}}
